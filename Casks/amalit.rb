@@ -24,8 +24,8 @@ cask "amalit" do
   end
 
   name "amalit"
-  desc "CLI for the Hadron AI-memory platform"
-  homepage "https://hadronmemory.com"
+  desc "CLI for the Amalit AI-memory platform"
+  homepage "https://us.amalit.ai"
 
   livecheck do
     skip "Auto-generated on release."
