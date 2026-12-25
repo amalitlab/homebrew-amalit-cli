@@ -7,14 +7,14 @@ brew tap amalitlab/amalit-cli
 brew install --cask amalit
 ```
 
-Casks are bumped by [amalit-cli](https://github.com/amalitlab/amalit-cli)'s
-release workflow (goreleaser) — or manually from a release's `checksums.txt`
-while the `HOMEBREW_TAP_TOKEN` secret is not yet configured there.
+Casks are written by [amalit-cli](https://github.com/amalitlab/amalit-cli)'s
+release workflow (goreleaser). A manual bump must keep the description and
+homepage identical to amalit-cli's `.goreleaser.yaml`.
 
 ## Moving from the `hadron` cask
 
 The `hadron` cask (last version 1.6.0) was removed in the Hadron-to-Amalit rename; the CLI is
-now the `amalit` cask. To switch:
+now the `amalit` cask. To switch (skip the first two lines if you never had `hadron`):
 
 ```sh
 brew uninstall --cask hadron
